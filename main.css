@@ -1,0 +1,77 @@
+body {
+    background: linear-gradient(135deg, #cfefff, #ffffff);
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.cards {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: stretch;
+    gap: 30px;
+    padding: 30px 40px
+}
+
+.card {
+    width: 30%;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+}
+
+.card1 {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 400;
+}
+
+.card2 {
+    font-family: 'Roboto', sans-serif;
+    font-weight: 500;
+}
+
+.card3 {
+    font-family: 'Playfair Display', sans-serif;
+    font-weight: 300;
+}
+.card:hover {
+   box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2); 
+}
+
+.card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+}
+
+.card-desc {
+    padding: 10px 15px;
+}
+
+.card-desc h3 {
+    text-align: left;
+}
+
+@media (max-width: 600px) {
+    .cards {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card {
+        width: 90%;
+    }
+
+    .card img {
+        width: 100%;
+        height: auto;
+    }
+}
